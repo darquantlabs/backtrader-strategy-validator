@@ -1,0 +1,42 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "backtrader-strategy-validator"
+version = "0.1.0"
+description = "AST-based look-ahead bias and rule validation for Backtrader strategies"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [{ name = "Josep Oriol Carne" }]
+keywords = ["backtrader", "trading", "backtesting", "lookahead-bias", "ast"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Office/Business :: Financial :: Investment",
+    "License :: OSI Approved :: MIT License",
+]
+
+[project.urls]
+Homepage = "https://github.com/joor0x/backtrader-strategy-validator"
+Issues = "https://github.com/joor0x/backtrader-strategy-validator/issues"
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "pytest-cov", "ruff", "mypy"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/bt_validator"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.mypy]
+files = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
