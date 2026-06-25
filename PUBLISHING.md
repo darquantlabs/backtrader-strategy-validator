@@ -91,8 +91,8 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/joor0x/backtrader-strategy-validator"
-Issues = "https://github.com/joor0x/backtrader-strategy-validator/issues"
+Homepage = "https://github.com/darquantlabs/backtrader-strategy-validator"
+Issues = "https://github.com/darquantlabs/backtrader-strategy-validator/issues"
 
 [project.optional-dependencies]
 dev = ["pytest>=7", "pytest-cov", "ruff", "mypy"]
@@ -234,7 +234,7 @@ gh repo create backtrader-strategy-validator \
 Si prefieres que GitHub te genere LICENSE y .gitignore de plantilla en vez de crearlos a mano, créalo vacío primero y clónalo:
 
 ```bash
-gh repo create joor0x/backtrader-strategy-validator \
+gh repo create darquantlabs/backtrader-strategy-validator \
   --public --license mit --gitignore Python --clone
 ```
 
